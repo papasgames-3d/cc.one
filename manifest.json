@@ -2,7 +2,7 @@
   "name": "Cookie Clicker",
   "short_name": "Cookie Clicker",
   "description": "Click cookies, build an empire. The original idle game.",
-  "start_url": "./",
+  "start_url": "./game.html",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#8b4513",
@@ -18,4 +18,4 @@
   "cache": {
     "max_age": 86400
   }
-} 
+}
